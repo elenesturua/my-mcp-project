@@ -1,0 +1,32 @@
+{
+  "31581ddb-0427-41be-86f6-fe287de42b42": {
+    "lastAccessedAt": 1767977911822,
+    "clientCapabilities": {
+      "sampling": {},
+      "elicitation": {
+        "form": {},
+        "url": {}
+      },
+      "roots": {
+        "listChanged": true
+      }
+    },
+    "clientInfo": {},
+    "protocolVersion": "unknown"
+  },
+  "98d4e5a0-8b95-4927-8b35-a47ab120e83b": {
+    "lastAccessedAt": 1767978576096,
+    "clientCapabilities": {
+      "sampling": {},
+      "elicitation": {
+        "form": {},
+        "url": {}
+      },
+      "roots": {
+        "listChanged": true
+      }
+    },
+    "clientInfo": {},
+    "protocolVersion": "unknown"
+  }
+}
